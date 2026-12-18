@@ -51,6 +51,16 @@
 - Artificial Intelligence and Machine Learning
 - Computer Vision
 
+
+## 🏆 Hackathons & Events
+
+| Event | Institution | Participation |
+|---|---|---|
+| Turing Much 2.0 | Bangalore Institute of Technology (BIT), Bengaluru | Participant |
+| Hackering 2.0 | RV Institute of Technology (RVIT) | Participant |
+
+
+
 ## 📊 GitHub Statistics
 
 <p align="center">
